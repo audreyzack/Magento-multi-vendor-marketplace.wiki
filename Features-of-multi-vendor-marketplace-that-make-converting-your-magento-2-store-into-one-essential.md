@@ -6,7 +6,7 @@ Converting your Magento 2 based store into a [multi-vendor marketplace](https://
 
 Image Source: https://www.mobicommerce.net/
 
-**The versatility that accompanies the marketplace extension also brings along following features. **
+**The versatility that accompanies the marketplace extension also brings along following features**.
 
 •	You can register your vendor account: All you need is to enter your company name, your name, phone no., and your email in the vendor registration page. It is later verified by the admin before approval. If the details put in by you fail to be verified as correct, your account will not be registered. The admin also controls the updating the vendor information in the backend.
 
